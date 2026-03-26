@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gogaga - Flight Selection</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+  <script src="https://kit.fontawesome.com/d1c2ea8b80.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:wght@400;600;700&family=Work+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app-shell">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-header">
+      <span class="sb-logo">gogaga</span>
+      <div class="sb-header-icons">
+        <span class="sb-hicon"><i class="fas fa-th-large"></i></span>
+        <span class="sb-hicon"><i class="fas fa-ellipsis-v"></i></span>
+      </div>
+    </div>
+
+    <p class="sb-section">MENU</p>
+
+    <a href="#" class="sb-item active" data-section="dashboard">
+      <i class="fas fa-home sb-ico"></i><span>Dashboard</span>
+    </a>
+
+    <div class="sb-group">
+      <a href="#" class="sb-item sb-toggler" data-target="leads-sub">
+        <i class="fas fa-filter sb-ico"></i>
+        <span>Leads</span>
+        <i class="fas fa-chevron-down sb-chev open"></i>
+      </a>
+      <div class="sb-sub open" id="leads-sub">
+        <a href="#" class="sb-sub-item is-active">
+          <span class="sb-subdot"></span><span>Leads</span>
+          <span class="sb-badge">5086</span>
+        </a>
+      </div>
+    </div>
+
+    <a href="#" class="sb-item"><i class="fas fa-map-marked-alt sb-ico"></i><span>Itineraries</span></a>
+    <a href="#" class="sb-item"><i class="fab fa-google sb-ico"></i><span>Google Reviews</span></a>
+    <a href="#" class="sb-item"><i class="fas fa-ticket-alt sb-ico"></i><span>Vouchers</span></a>
+
+    <div class="sb-group">
+      <a href="#" class="sb-item sb-toggler" data-target="accounts-sub">
+        <i class="fas fa-wallet sb-ico"></i><span>Accounts</span>
+        <i class="fas fa-chevron-right sb-chev"></i>
+      </a>
+      <div class="sb-sub" id="accounts-sub"></div>
+    </div>
+
+    <a href="#" class="sb-item"><i class="fas fa-chart-bar sb-ico"></i><span>Reports</span></a>
+    <a href="#" class="sb-item"><i class="fas fa-headset sb-ico"></i><span>Customer Support</span></a>
+
+    <p class="sb-section">USER CONTROL</p>
+
+    <a href="#" class="sb-item"><i class="fas fa-user-cog sb-ico"></i><span>User Settings</span></a>
+
+    <div class="sb-group">
+      <a href="#" class="sb-item sb-toggler" data-target="masters-sub">
+        <i class="fas fa-sliders-h sb-ico"></i><span>Masters Settings</span>
+        <i class="fas fa-chevron-right sb-chev"></i>
+      </a>
+      <div class="sb-sub" id="masters-sub"></div>
+    </div>
+
+    <a href="#" class="sb-item"><i class="fas fa-users sb-ico"></i><span>HRM</span></a>
+    <a href="#" class="sb-item"><i class="fas fa-boxes sb-ico"></i><span>Assets Management</span></a>
+
+    <p class="sb-section">PARTICIPANTS</p>
+
+    <a href="#" class="sb-item"><i class="fas fa-user-friends sb-ico"></i><span>Itinerary Customers</span></a>
+    <a href="#" class="sb-item"><i class="fas fa-handshake sb-ico"></i><span>Partners</span></a>
+
+    <div class="sb-group">
+      <a href="#" class="sb-item sb-toggler" data-target="suppliers-sub">
+        <i class="fas fa-truck sb-ico"></i><span>Suppliers</span>
+        <i class="fas fa-chevron-right sb-chev"></i>
+      </a>
+      <div class="sb-sub" id="suppliers-sub"></div>
+    </div>
+
+    <p class="sb-section">MISCELLANEOUS</p>
+  </aside>
+
+  <div class="main-area">
+
+    <div class="topbar">
+      <div class="tb-left">
+        <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+      </div>
+      <div class="tb-right">
+        <span class="tb-icon"><i class="fas fa-th-large"></i></span>
+        <span class="tb-icon tb-bell">
+          <i class="fas fa-bell"></i>
+          <span class="bell-dot"></span>
+        </span>
+        <span class="tb-icon"><i class="fas fa-comment-dots"></i></span>
+        <span class="tb-icon"><i class="fas fa-moon"></i></span>
+        <div class="tb-user-wrap">
+          <div class="tb-avatar-circle">
+            <img src="https://ui-avatars.com/api/?name=Girish+Kumar&background=2d6a4f&color=fff&size=32" alt="GK" style="width:32px;height:32px;border-radius:50%;"/>
+          </div>
+          <span class="tb-username">Girish Kumar <i class="fas fa-chevron-down" style="font-size:9px;"></i></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-body">
+
+      <div class="holiday-tabs">
+        <button class="htab active">Indian Holidays</button>
+        <button class="htab">International Holidays</button>
+      </div>
+
+      <div class="pkg-tabs">
+        <button class="ptab active">Package with Flights</button>
+        <button class="ptab">Package without Flights</button>
+      </div>
+
+      <div class="search-card">
+        <div class="search-row">
+          <div class="sf">
+            <label class="sf-lbl">Destination / City</label>
+            <input class="sf-inp" type="text" placeholder="City"/>
+          </div>
+          <div class="sf">
+            <label class="sf-lbl">Trip Start Date</label>
+            <input class="sf-inp" type="date" id="tripStartDate" value="2025-03-12"/>
+          </div>
+          <div class="sf">
+            <label class="sf-lbl">No of Passengers</label>
+            <select class="sf-inp">
+              <option>2 Adults, 2 Children</option>
+              <option>1 Adult</option>
+              <option>2 Adults</option>
+            </select>
+          </div>
+          <button class="sf-search"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="hotel-row">
+          <span class="hs-lbl">Hotel Standard</span>
+          <div class="star-grp">
+            <button class="star-btn">3★</button>
+            <button class="star-btn star-active">4★</button>
+            <button class="star-btn">5★</button>
+          </div>
+          <label class="addon-lbl"><input type="checkbox" class="addon-chk"/> Add Lunch</label>
+          <label class="addon-lbl"><input type="checkbox" class="addon-chk"/> Add Dinner</label>
+          <span class="hs-more"><i class="fas fa-ellipsis-h"></i></span>
+        </div>
+      </div>
+
+      <div class="route-bar">
+        <div class="rb-cell">
+          <span class="rb-lbl">From</span>
+          <span class="rb-val">Rajiv Gandhi International Airport (HYD), Hyderabad</span>
+        </div>
+        <div class="rb-div"></div>
+        <div class="rb-cell">
+          <span class="rb-lbl">Departure Date</span>
+          <span class="rb-val">Tue, Mar 12, 2025</span>
+        </div>
+        <div class="rb-div"></div>
+        <div class="rb-cell">
+          <span class="rb-lbl">To</span>
+          <span class="rb-val">Mopa Airport India (GOX), Goa</span>
+        </div>
+        <div class="rb-div"></div>
+        <div class="rb-cell">
+          <span class="rb-lbl">Return Date</span>
+          <span class="rb-val">Sun, May 17, 2025</span>
+        </div>
+      </div>
+
+      <div class="sum-bar">
+        <div class="sum-left">
+          <div class="sum-leg">
+            <span class="sum-dir">✈ Departure &nbsp;·&nbsp; <span id="sumDepAirline">Air India Express</span></span>
+            <span class="sum-times">
+              <span id="sumDepDep">11:30</span>
+              <span class="sum-arr-arrow"> → </span>
+              <span id="sumDepArr">18:55</span>
+            </span>
+            <span class="sum-price-tag" id="sumDepPrice">₹1,05,300.00</span>
+          </div>
+          <div class="sum-leg">
+            <span class="sum-dir">✈ Return &nbsp;·&nbsp; <span id="sumRetAirline">Air India Express</span></span>
+            <span class="sum-times">
+              <span id="sumRetDep">12:05</span>
+              <span class="sum-arr-arrow"> → </span>
+              <span id="sumRetArr">13:30</span>
+            </span>
+            <span class="sum-price-tag" id="sumRetPrice">₹1,05,300.00</span>
+          </div>
+        </div>
+        <div class="sum-right">
+          <span class="sum-pax">for 2 adult, 2 children</span>
+          <span class="sum-total-lbl">Total Round Fare</span>
+          <span class="sum-total-val" id="totalFare">₹2,10,600.00</span>
+        </div>
+      </div>
+
+      <div class="col-headers">
+        <div class="col-hdr left-hdr">
+          <span class="col-city">Outbound: Hyderabad (HYD) → Goa (GOX)</span>
+          <div class="col-sublabels">
+            <span>Departure</span><span>Duration</span><span>Arrived</span>
+          </div>
+        </div>
+        <div class="col-hdr right-hdr">
+          <span class="col-city">Return: Goa (GOX) → Hyderabad (HYD)</span>
+          <div class="col-sublabels">
+            <span>Departure</span><span>Duration</span><span>Arrival</span>
+          </div>
+        </div>
+      </div>
+      <div class="flights-grid">
+        <div class="flight-col" id="depCol">
+          <div class="fcard selected" data-col="dep" data-price="105300" data-airline="Air India Express" data-dep="11:30" data-arr="18:55">
+            <div class="fcard-row1">
+              <div class="f-logo aix">✕</div>
+              <div class="f-info"><span class="f-name">Air India Express</span><span class="f-num">IX 2879 TB</span></div>
+              <div class="f-times"><span class="f-dep">11:30</span><span class="f-arrow">→</span><span class="f-arr">18:55</span></div>
+              <div class="f-code">AWD</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹13,300.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc sel-inc">₹1,05,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="dep" data-price="105300" data-airline="Air India" data-dep="11:30" data-arr="18:55">
+            <div class="fcard-row1">
+              <div class="f-logo ai">AI</div>
+              <div class="f-info"><span class="f-name">Air India</span><span class="f-num">AI 2677 TC</span></div>
+              <div class="f-times"><span class="f-dep">11:30</span><span class="f-arrow">→</span><span class="f-arr">18:55</span></div>
+              <div class="f-code">AWD</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹13,300.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹1,05,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="dep" data-price="94144" data-airline="Indigo" data-dep="20:50" data-arr="06:20">
+            <div class="fcard-row1">
+              <div class="f-logo indigo">6E</div>
+              <div class="f-info"><span class="f-name">Indigo</span><span class="f-num">6E 418 2EM 1M</span></div>
+              <div class="f-times"><span class="f-dep">20:50</span><span class="f-arrow">→</span><span class="f-arr">06:20</span></div>
+              <div class="f-code">AWD</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹11,000.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹94,144.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="dep" data-price="93300" data-airline="Star Air" data-dep="09:50" data-arr="17:55">
+            <div class="fcard-row1">
+              <div class="f-logo star">★</div>
+              <div class="f-info"><span class="f-name">Star Air</span><span class="f-num">S5 231 700 233 702</span></div>
+              <div class="f-times"><span class="f-dep">09:50</span><span class="f-arrow">→</span><span class="f-arr">17:55</span></div>
+              <div class="f-code">AWD</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹10,500.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹93,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="dep" data-price="93300" data-airline="Star Air" data-dep="14:20" data-arr="22:10">
+            <div class="fcard-row1">
+              <div class="f-logo star">★</div>
+              <div class="f-info"><span class="f-name">Star Air</span><span class="f-num">S5 213 700 225 702</span></div>
+              <div class="f-times"><span class="f-dep">14:20</span><span class="f-arrow">→</span><span class="f-arr">22:10</span></div>
+              <div class="f-code">AWD</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹10,500.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹93,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+        </div>
+        <div class="flight-col right-col" id="retCol">
+
+          <div class="fcard selected" data-col="ret" data-price="105300" data-airline="Air India Express" data-dep="12:05" data-arr="13:30">
+            <div class="fcard-row1">
+              <div class="f-logo aix">✕</div>
+              <div class="f-info"><span class="f-name">Air India Express</span><span class="f-num">IX 2879 TB</span></div>
+              <div class="f-times"><span class="f-dep">12:05</span><span class="f-arrow">→</span><span class="f-arr">13:30</span></div>
+              <div class="f-code">GDX</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹13,300.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc sel-inc">₹1,05,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="ret" data-price="105300" data-airline="Air India" data-dep="13:15" data-arr="06:15">
+            <div class="fcard-row1">
+              <div class="f-logo ai">AI</div>
+              <div class="f-info"><span class="f-name">Air India</span><span class="f-num">AI 2677 TC</span></div>
+              <div class="f-times"><span class="f-dep">13:15</span><span class="f-arrow">→</span><span class="f-arr">06:15</span></div>
+              <div class="f-code">GDX</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹13,300.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹1,05,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="ret" data-price="94144" data-airline="Indigo" data-dep="20:50" data-arr="06:20">
+            <div class="fcard-row1">
+              <div class="f-logo indigo">6E</div>
+              <div class="f-info"><span class="f-name">Indigo</span><span class="f-num">6E 418 2EM 1M</span></div>
+              <div class="f-times"><span class="f-dep">20:50</span><span class="f-arrow">→</span><span class="f-arr">06:20</span></div>
+              <div class="f-code">GDX</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹11,000.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹94,144.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="ret" data-price="93300" data-airline="Star Air" data-dep="09:50" data-arr="17:55">
+            <div class="fcard-row1">
+              <div class="f-logo star">★</div>
+              <div class="f-info"><span class="f-name">Star Air</span><span class="f-num">S5 231 700 233 702</span></div>
+              <div class="f-times"><span class="f-dep">09:50</span><span class="f-arrow">→</span><span class="f-arr">17:55</span></div>
+              <div class="f-code">GDX</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹10,500.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹93,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+
+          <div class="fcard" data-col="ret" data-price="93300" data-airline="Star Air" data-dep="15:40" data-arr="23:30">
+            <div class="fcard-row1">
+              <div class="f-logo star">★</div>
+              <div class="f-info"><span class="f-name">Star Air</span><span class="f-num">S5 213 700 225 702</span></div>
+              <div class="f-times"><span class="f-dep">15:40</span><span class="f-arrow">→</span><span class="f-arr">23:30</span></div>
+              <div class="f-code">GDX</div>
+            </div>
+            <div class="fcard-row2">
+              <span class="p-base">₹10,500.00 <em class="t-o">BASE</em></span>
+              <span class="p-inc">₹93,300.00 <em class="t-g">INC</em></span>
+              <span class="p-nonref"><em class="t-r">Non Refundable</em></span>
+              <a class="p-rules" href="#">Rules</a>
+            </div>
+            <div class="fcard-row3">
+              <span><i class="fas fa-suitcase-rolling"></i> Hand Baggage - 7 kg</span>
+              <span><i class="fas fa-luggage-cart"></i> Check-In Baggage</span>
+              <span class="f-refund"><i class="fas fa-check-circle"></i> Refundable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="sb-overlay" id="sbOverlay"></div>
+<script src="app.js"></script>
+</body>
+</html>
